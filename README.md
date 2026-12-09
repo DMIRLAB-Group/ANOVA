@@ -1,6 +1,6 @@
 # Blockwise HDRS Estimation
 
-Code for **Heterogeneous Dose-Response Surface Estimation via Blockwise Decomposition under Limited Overlap**.
+Code for **Heterogeneous Dose-Response Surface Estimation via Blockwise Decomposition under Limited Overlap**, accepted by AAAI 2027.
 
 ## Installation
 
